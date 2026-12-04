@@ -1,0 +1,9 @@
+{
+  "format": "ebus-scenario-manifest",
+  "version": 1,
+  "name": "Demo Santa Marta (3 rutas, 2 buses)",
+  "description": "Trazados ilustrativos sobre calles reales de Santa Marta. Pasajeros, vueltas y cargadores son ESTIMACIONES para la demostración, no datos oficiales del SETP.",
+  "city": "santa-marta",
+  "catalog": "buses",
+  "routes": "santa-marta-demo.routes.geojson"
+}

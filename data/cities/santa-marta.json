@@ -1,0 +1,26 @@
+{
+  "id": "santa-marta",
+  "name": "Santa Marta",
+  "country": "Colombia",
+  "center": [11.235, -74.2],
+  "zoom": 13,
+  "currency": "COP",
+  "climate": {
+    "description": "Clima tropical cálido y húmedo del Caribe; A/C en uso casi todo el día.",
+    "acFactor": { "value": 1.2, "unit": "×", "source": "TODO", "status": "estimacion", "note": "+20 % como en el caso ENE-09. Reemplazar con telemetría de buses con A/C en la ciudad." }
+  },
+  "tariffs": {
+    "electricityPerKWh": { "value": 900, "unit": "COP/kWh", "source": "TODO", "status": "estimacion", "note": "Tarifa comercial/industrial del operador de red local. Reemplazar con la tarifa contratada." },
+    "dieselPerLiter": { "value": 2900, "unit": "COP/L", "source": "TODO", "status": "estimacion", "note": "Precio de referencia del ACPM en Santa Marta (MinEnergía/CREG publica precios por ciudad)." }
+  },
+  "emissions": {
+    "dieselKgCO2PerTJ": { "value": 74100, "unit": "kg CO2/TJ", "source": "IPCC 2006 Guidelines, Vol. 2 (Energía): gas/diesel oil, valor por defecto; reproducido en https://www.legislation.gov.uk/eur/2018/2066/annex/VI/data.pdf", "status": "verificado" },
+    "dieselNcvMJPerKg": { "value": 43.0, "unit": "MJ/kg", "source": "IPCC 2006 Guidelines, Vol. 2 (Energía): PCI gas/diesel oil 43,0 TJ/Gg; reproducido en https://www.legislation.gov.uk/eur/2018/2066/annex/VI/data.pdf", "status": "verificado" },
+    "dieselDensityKgPerL": { "value": 0.84, "unit": "kg/L", "source": "TODO", "status": "estimacion", "note": "Valor típico de diésel. Para ACPM colombiano consultar FECOC (UPME)." },
+    "gridKgCO2PerKWh": { "value": 0.15, "unit": "kg CO2/kWh", "source": "TODO", "status": "estimacion", "note": "Reemplazar con el factor de emisión del SIN publicado por la UPME (docs.upme.gov.co, 'Factores de emisión del SIN')." }
+  },
+  "dieselBus": {
+    "litersPerKm": { "value": 0.4, "unit": "L/km", "source": "TODO", "status": "estimacion", "note": "Bus diésel de 12 m de referencia. Reemplazar con el consumo real del operador." }
+  },
+  "operatingDaysPerYear": { "value": 360, "unit": "días/año", "source": "TODO", "status": "estimacion" }
+}

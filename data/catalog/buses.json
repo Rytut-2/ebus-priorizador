@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "buses": [
+    {
+      "id": "byd-k9m",
+      "name": "BYD K9M (12 m)",
+      "batteryKWh": { "value": 324, "unit": "kWh", "source": "BYD, ficha MY20 K9M (California HVIP): https://californiahvip.org/wp-content/uploads/2020/09/MY20-K9M-ZE-200115.pdf", "status": "verificado", "note": "Capacidad inicial; la ficha indica que puede disminuir con el tiempo." },
+      "baseConsumptionKWhPerKm": { "value": 1.24, "unit": "kWh/km", "source": "Prueba Altoona LTI-BT-R1307 (1,99 kWh/mi, K9 324 kWh), citada en https://en.wikipedia.org/wiki/BYD_K_series", "status": "verificado", "note": "Ciclo de prueba de EE. UU.; no representa el clima ni el tráfico de Santa Marta." },
+      "maxChargePowerKW": { "value": 80, "unit": "kW", "source": "BYD, ficha MY20 K9M (California HVIP): https://californiahvip.org/wp-content/uploads/2020/09/MY20-K9M-ZE-200115.pdf", "status": "verificado", "note": "'Charging Capacity 80 kW'." },
+      "curbMassKg": { "value": 13500, "unit": "kg", "source": "TODO", "status": "estimacion" },
+      "passengerCapacity": { "value": 70, "unit": "pasajeros", "source": "TODO", "status": "estimacion" }
+    },
+    {
+      "id": "yutong-e12",
+      "name": "Yutong E12 (12 m)",
+      "batteryKWh": { "value": 422.87, "unit": "kWh", "source": "Yutong, página oficial E12: https://en.yutong.com/products/E12.shtml", "status": "verificado" },
+      "baseConsumptionKWhPerKm": { "value": 1.2, "unit": "kWh/km", "source": "TODO", "status": "estimacion", "note": "El fabricante no publica consumo en la página consultada." },
+      "maxChargePowerKW": { "value": 150, "unit": "kW", "source": "TODO", "status": "estimacion", "note": "La página oficial solo indica corriente de carga (250 A estándar chino / 200 A estándar europeo), no potencia." },
+      "curbMassKg": { "value": 13500, "unit": "kg", "source": "TODO", "status": "estimacion" },
+      "passengerCapacity": { "value": 61, "unit": "pasajeros", "source": "Yutong, página oficial E12: https://en.yutong.com/products/E12.shtml", "status": "verificado", "note": "La misma página muestra 61 en la ficha y 70 en el listado; confirmar con el fabricante." }
+    }
+  ]
+}

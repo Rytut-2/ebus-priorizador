@@ -1,0 +1,16 @@
+{
+  "name": "ebus-priorizador",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Prioritización de rutas para buses eléctricos – WFEO 2027 Clean Mobility and Energy Transition",
+  "license": "Apache-2.0",
+  "workspaces": ["packages/*", "apps/*"],
+  "scripts": {
+    "start": "npm install --no-audit --no-fund && npm run dev",
+    "dev": "npm run dev -w @ebus/web",
+    "build": "npm run build -w @ebus/web",
+    "test": "npm test -w @ebus/engine",
+    "typecheck": "npm run typecheck -w @ebus/engine && npm run typecheck -w @ebus/web"
+  },
+  "engines": { "node": ">=20" }
+}

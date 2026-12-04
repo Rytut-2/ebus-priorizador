@@ -1,0 +1,5 @@
+eBus Priorizador
+Copyright 2026 Los autores del proyecto eBus Priorizador (hackatón WFEO 2027)
+
+Este producto incluye datos de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL),
+usa el servicio de rutas OSRM y la API de elevación de Open-Meteo (Copernicus DEM GLO-90).
